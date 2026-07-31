@@ -1,0 +1,2 @@
+E:/Adihat-main - Copy/android/app/.cxx/Debug/38e4h6h6/armeabi-v7a/CMakeFiles/edit_cache.dir
+E:/Adihat-main - Copy/android/app/.cxx/Debug/38e4h6h6/armeabi-v7a/CMakeFiles/rebuild_cache.dir

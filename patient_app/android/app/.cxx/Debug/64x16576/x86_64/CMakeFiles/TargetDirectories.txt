@@ -1,0 +1,2 @@
+E:/Adihat-main - Copy/android/app/.cxx/Debug/64x16576/x86_64/CMakeFiles/edit_cache.dir
+E:/Adihat-main - Copy/android/app/.cxx/Debug/64x16576/x86_64/CMakeFiles/rebuild_cache.dir

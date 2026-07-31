@@ -1,0 +1,2 @@
+E:/Adihat-main/android/app/.cxx/Debug/4u1w191c/x86_64/CMakeFiles/edit_cache.dir
+E:/Adihat-main/android/app/.cxx/Debug/4u1w191c/x86_64/CMakeFiles/rebuild_cache.dir

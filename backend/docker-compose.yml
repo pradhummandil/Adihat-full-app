@@ -1,0 +1,22 @@
+version: '3.8'
+
+services:
+  adihat-backend:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: adihat-enterprise-backend
+    restart: always
+    ports:
+      - "3000:3000"
+    environment:
+      - PORT=3000
+      - API_PREFIX=api/v1
+      - NODE_ENV=production
+    env_file:
+      - .env.production
+    healthcheck:
+      test: ["CMD", "curl", "-f", "http://localhost:3000/api/v1/health"]
+      interval: 30s
+      timeout: 10s
+      retries: 3
